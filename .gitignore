@@ -1,0 +1,54 @@
+@'
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Private backend data
+backend/data/
+backend/uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Personal demo/reference files
+*.jpg
+*.jpeg
+*.xlsx
+*.xls
+*.pdf
+*.txt
+
+# Python cache
+.pytest_cache/
+'@ | Set-Content -Encoding utf8 .gitignore
